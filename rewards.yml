@@ -1,0 +1,17 @@
+# ==========================================
+# Rewards Configuration
+# ==========================================
+rewards:
+  default:
+    economy: 100.0
+    commands:
+      - "give %player% diamond 3"
+      - "xp add %player% 10 levels"
+      - "tellraw %player% {\"text\":\"You received the default quiz rewards!\",\"color\":\"green\"}"
+  rare:
+    chance: 0.20
+    economy: 500.0
+    commands:
+      - "give %player% netherite_ingot 1"
+      - "xp add %player% 30 levels"
+      - "tellraw %player% {\"text\":\"Wow! You got a RARE reward!\",\"color\":\"gold\",\"bold\":true}"

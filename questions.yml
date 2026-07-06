@@ -1,0 +1,37 @@
+# ==========================================
+# Questions Bank Configuration
+# ==========================================
+questions:
+  - id: "q1"
+    question: "What is the crafting ingredient for a Beacon?"
+    answers:
+      - "nether star"
+      - "netherstar"
+  - id: "q2"
+    question: "How many obsidian blocks are required to build a minimum-sized nether portal?"
+    answers:
+      - "10"
+      - "ten"
+  - id: "q3"
+    question: "Which mob is known to be afraid of cats?"
+    answers:
+      - "creeper"
+      - "creepers"
+      - "phantom"
+      - "phantoms"
+  - id: "q4"
+    question: "What is the maximum number of blocks a piston can push?"
+    answers:
+      - "12"
+      - "twelve"
+  - id: "q5"
+    question: "Which developer created Minecraft?"
+    answers:
+      - "notch"
+      - "persson"
+      - "mojang"
+  - id: "q6"
+    question: "What resource is mined to power power-rails, craft clocks, and build music blocks?"
+    answers:
+      - "redstone"
+      - "redstone dust"

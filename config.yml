@@ -1,0 +1,60 @@
+# ==========================================
+# CoverDashAutoQuiz Configuration
+# ==========================================
+database:
+  file: "database.db"
+  save-interval: 300
+quiz:
+  enabled: true
+  interval: 600
+  duration: 30
+  min-players: 2
+  case-sensitive: false
+anti-spam:
+  min-chars: 1
+  cooldown: 1.5
+  strip-colors: true
+visuals:
+  bossbar:
+    enabled: true
+    title: "<gradient:#ff4e50:#f9d423><b>Quiz Active:</b> %question%</gradient>"
+    color: YELLOW
+    style: PROGRESS
+  actionbar:
+    enabled: true
+    message: "<gray>Time left: <red><b>%time%s</b></red></gray>"
+  title:
+    enabled: true
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+    start-header: "<gold><b>QUIZ TIME!</b></gold>"
+    start-footer: "<yellow>Check chat for the question!</yellow>"
+    end-header: "<green><b>QUIZ FINISHED</b></green>"
+    end-footer: "<gray>Winner: <gold>%winner%</gold></gray>"
+sounds:
+  quiz-start:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 1.0
+    pitch: 1.2
+  quiz-win:
+    enabled: true
+    sound: UI_TOAST_CHALLENGE_COMPLETE
+    volume: 1.0
+    pitch: 1.0
+  quiz-fail:
+    enabled: true
+    sound: ENTITY_VILLAGER_NO
+    volume: 1.0
+    pitch: 0.8
+  countdown-tick:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_PLING
+    volume: 0.5
+    pitch: 1.5
+celebration:
+  fireworks:
+    enabled: true
+    amount: 5
+    delay: 5

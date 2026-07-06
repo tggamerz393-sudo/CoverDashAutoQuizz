@@ -1,0 +1,27 @@
+name: CoverDashAutoQuiz
+version: '1.0.0'
+main: com.coverdash.autoquiz.CoverDashAutoQuiz
+api-version: '1.21'
+author: CoverDash
+description: An elegant automatic chat quiz plugin.
+softdepend:
+  - Vault
+  - PlaceholderAPI
+commands:
+  quiz:
+    description: Core command for CoverDashAutoQuiz.
+    usage: /quiz <subcommand>
+    permission: coverdash.quiz.use
+permissions:
+  coverdash.quiz.admin:
+    description: Allows administrative access to the Quiz system.
+    default: op
+  coverdash.quiz.use:
+    description: Allows general command usage and participating in quiz.
+    default: true
+  coverdash.quiz.reload:
+    description: Allows reloading the quiz configs.
+    default: op
+  coverdash.quiz.stats:
+    description: Allows players to check their own and others' stats.
+    default: true
